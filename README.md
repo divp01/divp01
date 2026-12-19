@@ -15,7 +15,7 @@
 
 I am a Firmware Engineer specializing in bare-metal embedded programming, real-time operating systems (FreeRTOS), communication bus drivers, and silicon platform validation. 
 
-- **Industry Background:** 2+ years of silicon firmware development and verification experience at **Intel Corporation** (low-level C, virtual platform simulation, boot triage, and automated regression testing).
+- **Industry Background:** 2+ years of silicon firmware development(UEFI) at **Intel Corporation** (low-level C, virtual platform simulation, boot triage, and automated regression testing).
 - **Education:** M.Tech in Embedded Systems from Nirma University (Score: 89%).
 - **Research:** Published author on **[IEEE Xplore](https://ieeexplore.ieee.org/document/11135576)** (*Intelligent Real-Time Traffic Signal System using FreeRTOS*).
 - **Certified Credential:** Proctored NPTEL (IIT Kharagpur) Elite Certificate in *Problem Solving through Programming in C* (Score: 83%).
